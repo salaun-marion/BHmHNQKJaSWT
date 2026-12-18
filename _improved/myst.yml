@@ -1,0 +1,51 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+
+version: 1
+extends:
+  - meta-jdh.yml
+project:
+  id: 5fe1a20e-e42c-42c8-bea5-09570e66eea0
+  open_access: true
+  plugins:
+    - plugins/fix-link-escapes.mjs
+    - plugins/hermeneutics.mjs
+    - plugins/hide-figure-code.mjs
+    - plugins/jdh-dialogue.mjs
+    - plugins/jdh-figures.mjs
+    - plugins/jdh-lists.mjs
+    - plugins/jdh-table.mjs
+    - plugins/narrative-code.mjs
+    - plugins/zenodo-doi-links.mjs
+  toc:
+    - file: article.md
+  numbering:
+    sound:
+      enabled: true
+      template: Sound %s
+    video:
+      enabled: true
+      template: Video %s
+  bibliography:
+    - references.bib
+  title: "Debates on a Burden: Exploring the Connotations of the Wehrmacht in Post-War German Politics"
+  keywords:
+    - political history
+    - parliamentary history
+    - word embeddings
+    - discourse analysis
+  authors:
+    - name: Maximilian C. Teich
+      orcid: https://orcid.org/0009-0000-7084-8291
+      affiliations:
+        - institution: University of Passau
+          ror: https://ror.org/05ydjnb78
+  github: https://github.com/salaun-marion/BHmHNQKJaSWT
+  doi: 10.1515/jdh-2025-0002
+  social:
+    url: https://journalofdigitalhistory.org/en/article/BHmHNQKJaSWT
+  date: 2025-11-06
+  license: CC-BY-NC-ND-4.0
+  venue:
+    title: Varia
+site:
+  template: book-theme
